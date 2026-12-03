@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="840" viewBox="0 0 1480 840">
+  <defs>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#CBD5E1"/>
+    </pattern>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <polygon points="0 0, 10 4, 0 8" fill="#EF4444"/>
+    </marker>
+  </defs>
+  <rect width="1480" height="840" fill="#F1F5F9"/>
+  <rect width="1480" height="840" fill="url(#dotgrid)"/>
+  <rect x="24" y="16" width="1432" height="56" rx="10" fill="#0F172A"/>
+  <text x="44" y="41" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">[Tên Lớp]_IT103_Session05_Ex02</text>
+  <text x="44" y="61" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#CBD5E1">Bài 5.2: Responsive Card Fill container (1136px ↔ 704px) &amp; Swap instance</text>
+  <rect x="24" y="82" width="642.0" height="26" rx="6" fill="#1E293B"/>
+  <text x="38" y="100" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="start">Frame/Desktop (1200px -&gt; Thẻ 1136px) &amp; Frame/Tablet (768px -&gt; Thẻ 704px)</text>
+  <rect x="24" y="112" width="860" height="700" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <text x="48" y="146" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#0F172A" text-anchor="start">Ảnh Bước 3 — Frame/Tablet (W = 768px, Padding 32 -&gt; 2 thẻ tự co còn 704px)</text>
+  <rect x="48" y="160" width="620" height="440" rx="12" fill="#F1F5F9" stroke="#0F172A" stroke-width="1.8"/>
+  <rect x="72" y="184" width="572" height="172" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="92" y="218" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="bold" fill="#0F172A" text-anchor="start">Card/Appointment 1 — Bà Trần Thị Lan (73 tuổi • Có BHYT)</text>
+  <text x="92" y="244" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="start">Khung giờ còn chỗ (3/5) • Phí khám: 40.000đ</text>
+  <text x="92" y="270" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#059669" text-anchor="start">W trong Frame/Desktop: 1136px  |  W trong Frame/Tablet: 704px</text>
+  <rect x="468" y="294" width="156" height="44" rx="8" fill="#10B981"/>
+  <text x="546" y="321" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#0F172A" text-anchor="middle">Tiếp nhận</text>
+  <rect x="72" y="376" width="572" height="200" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="92" y="410" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="bold" fill="#0F172A" text-anchor="start">Card/Appointment 2 — Anh Lê Quốc Bảo (Không có BHYT)</text>
+  <text x="92" y="436" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#DC2626" text-anchor="start">Khung giờ ĐÃ ĐẦY (5/5) • Phí khám: 200.000đ</text>
+  <text x="92" y="468" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#059669" text-anchor="start">Bonus (+10) Text/Hint 2 (Ctrl+Shift+H): Vui lòng chọn khung giờ khác</text>
+  <rect x="438" y="512" width="186" height="44" rx="8" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1"/>
+  <text x="531" y="539" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#475569" text-anchor="middle">Khung giờ đã đầy</text>
+  <rect x="908" y="82" width="285.0" height="26" rx="6" fill="#1E293B"/>
+  <text x="922" y="100" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="start">Đáp án số đo W &amp; Trình tự BT02</text>
+  <rect x="908" y="112" width="548" height="700" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <rect x="926" y="142" width="512" height="234" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="926" y="142" width="5" height="234" rx="2" fill="#0F172A"/>
+  <text x="942" y="166" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">Số đo W của Card/Appointment 1 nộp LMS ([VERIFIED])</text>
+  <text x="942" y="187" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Trong Frame/Desktop (1200px, lề 32px): W của</text>
+  <text x="942" y="205" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   Card/Appointment 1 = 1136px (1200 - 2 × 32).</text>
+  <text x="942" y="223" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Trong Frame/Tablet (768px, lề 32px): W của</text>
+  <text x="942" y="241" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   Card/Appointment 1 = 704px (768 - 2 × 32).</text>
+  <text x="942" y="259" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Bước 2: Swap instance Button 2 từ Accept -&gt; Full</text>
+  <text x="942" y="277" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   (màu xám &#x27;Khung giờ đã đầy&#x27;).</text>
+  <text x="942" y="295" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Điểm cộng (+10): Trong Frame/Tablet, mở</text>
+  <text x="942" y="313" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   Card/Appointment 2 &gt; Row/Footer 2 &gt; Column/Fee 2 -&gt;</text>
+  <text x="942" y="331" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   chọn Text/Hint 2 -&gt; Ctrl + Shift + H để hiện &#x27;Vui lòng</text>
+  <text x="942" y="349" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   chọn khung giờ khác&#x27;, thẻ tự cao thêm 1 dòng.</text>
+</svg>

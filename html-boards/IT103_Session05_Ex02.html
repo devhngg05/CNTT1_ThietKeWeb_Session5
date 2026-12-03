@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>[Tên Lớp]_IT103_Session05_Ex02 — Sửa hai thẻ tiếp nhận khám bệnh cho Desktop và Tablet</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Inter", "Segoe UI", system-ui, Arial, sans-serif; background: #f1f5f9; color: #0f172a; line-height: 1.6; }
+    header { position: sticky; top: 0; z-index: 20; background: #0f172a; color: #fff; padding: 12px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .badge { background: #1e293b; border: 1px solid #475569; color: #f8fafc; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+    .toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    button, .btn-nav { background: #fff; color: #0f172a; border: 1px solid #cbd5e1; padding: 7px 13px; border-radius: 7px; font-size: 13px; font-weight: 600; cursor: pointer; text-decoration: none; }
+    button.primary { background: #10b981; color: #0f172a; border-color: #059669; font-weight: 700; }
+    a.figma { background: #7c3aed; color: #fff; border-color: #6d28d9; }
+    main { max-width: 1520px; margin: 20px auto 48px; padding: 0 20px; }
+    .panel { background: #fff; border: 1px solid #cbd5e1; border-radius: 12px; padding: 20px 24px; margin-bottom: 24px; }
+    .svg-wrap { overflow-x: auto; background: #e2e8f0; border-radius: 10px; padding: 12px; border: 1px solid #cbd5e1; }
+    .svg-wrap svg { display: block; max-width: 100%; height: auto; margin: 0 auto; background: #fff; border-radius: 8px; }
+    table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 14px; }
+    th, td { border: 1px solid #cbd5e1; padding: 9px 12px; text-align: left; vertical-align: top; }
+    th { background: #f8fafc; font-weight: 700; }
+    code { background: #f1f5f9; padding: 2px 6px; border-radius: 4px; font-size: 13px; }
+    pre.code-block { background: #0f172a; color: #f8fafc; padding: 14px; border-radius: 8px; overflow-x: auto; }
+    pre.code-block code { background: none; color: inherit; }
+    .toast { position: fixed; bottom: 20px; right: 20px; background: #0f172a; color: #fff; padding: 10px 18px; border-radius: 8px; font-size: 13.5px; display: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <a class="btn-nav" href="../index.html">⌂ Tổng hợp Session 05</a>
+      <span class="badge">5.2 • MEDIUM</span>
+      <strong id="boardTitle">[Tên Lớp]_IT103_Session05_Ex02</strong>
+    </div>
+    <div class="toolbar">
+      <input id="classInput" type="text" placeholder="Nhập Tên Lớp (VD: KS24A)" style="padding:6px 10px;border-radius:6px;border:1px solid #475569;font-size:13px;width:180px;"/>
+      <a class="btn-nav figma" href="https://www.figma.com/design/D36DvIyVPIwcc3nurKXLij/IT103-BTVN---File-mau-S04-S08?node-id=27-5124" target="_blank" rel="noopener noreferrer">Mở File mẫu Figma ↗</a>
+      <button class="primary" onclick="copySvg()">Copy SVG dán Figma</button>
+      <button onclick="copyMd()">Copy Đáp án LMS</button>
+      <a class="btn-nav" href="IT103_Session05_Ex01.html">← Ex01</a><a class="btn-nav" href="IT103_Session05_Ex03.html">Ex03 →</a>
+    </div>
+  </header>
+  <main>
+    <section class="panel"><div class="svg-wrap" id="svgContainer"><svg xmlns="http://www.w3.org/2000/svg" width="1480" height="840" viewBox="0 0 1480 840">
+  <defs>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#CBD5E1"/>
+    </pattern>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <polygon points="0 0, 10 4, 0 8" fill="#EF4444"/>
+    </marker>
+  </defs>
+  <rect width="1480" height="840" fill="#F1F5F9"/>
+  <rect width="1480" height="840" fill="url(#dotgrid)"/>
+  <rect x="24" y="16" width="1432" height="56" rx="10" fill="#0F172A"/>
+  <text x="44" y="41" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">[Tên Lớp]_IT103_Session05_Ex02</text>
+  <text x="44" y="61" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#CBD5E1">Bài 5.2: Responsive Card Fill container (1136px ↔ 704px) &amp; Swap instance</text>
+  <rect x="24" y="82" width="642.0" height="26" rx="6" fill="#1E293B"/>
+  <text x="38" y="100" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="start">Frame/Desktop (1200px -&gt; Thẻ 1136px) &amp; Frame/Tablet (768px -&gt; Thẻ 704px)</text>
+  <rect x="24" y="112" width="860" height="700" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <text x="48" y="146" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#0F172A" text-anchor="start">Ảnh Bước 3 — Frame/Tablet (W = 768px, Padding 32 -&gt; 2 thẻ tự co còn 704px)</text>
+  <rect x="48" y="160" width="620" height="440" rx="12" fill="#F1F5F9" stroke="#0F172A" stroke-width="1.8"/>
+  <rect x="72" y="184" width="572" height="172" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="92" y="218" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="bold" fill="#0F172A" text-anchor="start">Card/Appointment 1 — Bà Trần Thị Lan (73 tuổi • Có BHYT)</text>
+  <text x="92" y="244" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="start">Khung giờ còn chỗ (3/5) • Phí khám: 40.000đ</text>
+  <text x="92" y="270" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#059669" text-anchor="start">W trong Frame/Desktop: 1136px  |  W trong Frame/Tablet: 704px</text>
+  <rect x="468" y="294" width="156" height="44" rx="8" fill="#10B981"/>
+  <text x="546" y="321" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#0F172A" text-anchor="middle">Tiếp nhận</text>
+  <rect x="72" y="376" width="572" height="200" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="92" y="410" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="bold" fill="#0F172A" text-anchor="start">Card/Appointment 2 — Anh Lê Quốc Bảo (Không có BHYT)</text>
+  <text x="92" y="436" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#DC2626" text-anchor="start">Khung giờ ĐÃ ĐẦY (5/5) • Phí khám: 200.000đ</text>
+  <text x="92" y="468" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#059669" text-anchor="start">Bonus (+10) Text/Hint 2 (Ctrl+Shift+H): Vui lòng chọn khung giờ khác</text>
+  <rect x="438" y="512" width="186" height="44" rx="8" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1"/>
+  <text x="531" y="539" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#475569" text-anchor="middle">Khung giờ đã đầy</text>
+  <rect x="908" y="82" width="285.0" height="26" rx="6" fill="#1E293B"/>
+  <text x="922" y="100" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="start">Đáp án số đo W &amp; Trình tự BT02</text>
+  <rect x="908" y="112" width="548" height="700" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <rect x="926" y="142" width="512" height="234" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="926" y="142" width="5" height="234" rx="2" fill="#0F172A"/>
+  <text x="942" y="166" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">Số đo W của Card/Appointment 1 nộp LMS ([VERIFIED])</text>
+  <text x="942" y="187" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Trong Frame/Desktop (1200px, lề 32px): W của</text>
+  <text x="942" y="205" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   Card/Appointment 1 = 1136px (1200 - 2 × 32).</text>
+  <text x="942" y="223" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Trong Frame/Tablet (768px, lề 32px): W của</text>
+  <text x="942" y="241" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   Card/Appointment 1 = 704px (768 - 2 × 32).</text>
+  <text x="942" y="259" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Bước 2: Swap instance Button 2 từ Accept -&gt; Full</text>
+  <text x="942" y="277" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   (màu xám &#x27;Khung giờ đã đầy&#x27;).</text>
+  <text x="942" y="295" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Điểm cộng (+10): Trong Frame/Tablet, mở</text>
+  <text x="942" y="313" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   Card/Appointment 2 &gt; Row/Footer 2 &gt; Column/Fee 2 -&gt;</text>
+  <text x="942" y="331" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   chọn Text/Hint 2 -&gt; Ctrl + Shift + H để hiện &#x27;Vui lòng</text>
+  <text x="942" y="349" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   chọn khung giờ khác&#x27;, thẻ tự cao thêm 1 dòng.</text>
+</svg>
+</div></section>
+    <section class="panel"><h1>[Tên Lớp]_IT103_Session05_Ex02 — Sửa hai thẻ tiếp nhận khám bệnh cho Desktop và Tablet</h1>
+<ul>
+<li><strong>Mã bài:</strong> <code>6af12b0ca9ae4dd12ebf343c</code> | <strong>Độ khó:</strong> <code>MEDIUM</code></li>
+<li><strong>File mẫu Figma:</strong> [Mở node BT02](https://www.figma.com/design/D36DvIyVPIwcc3nurKXLij/IT103-BTVN---File-mau-S04-S08?node-id=27-5124) <em>(Duplicate → đặt tên <code>[Tên Lớp]_IT103_Session05_Ex02</code>)</em></li>
+</ul>
+<h2>Đáp án số đo nộp LMS (<code>[VERIFIED]</code>)</h2>
+<ul>
+<li><code>W</code> của <code>Card/Appointment 1</code> trong <strong><code>Frame/Desktop</code></strong> (<code>1200px</code>): <strong><code>1136px</code></strong> <em>(1200 − 2 × 32)</em>.</li>
+<li><code>W</code> của <code>Card/Appointment 1</code> trong <strong><code>Frame/Tablet</code></strong> (<code>768px</code>): <strong><code>704px</code></strong> <em>(768 − 2 × 32)</em>.</li>
+</ul>
+<h2>Tóm tắt thao tác &amp; Điểm cộng (+10)</h2>
+<p>1. Chọn cả <code>Card/Appointment 1</code> và <code>Card/Appointment 2</code> → <strong><code>W: Fill container</code></strong>.</p>
+<p>2. Chọn <code>Button 2</code> trong <code>Card/Appointment 2</code> → <strong>Swap instance</strong> <code>Accept</code> → <strong><code>Full</code></strong> (<code>Khung giờ đã đầy</code>).</p>
+<p>3. Nhân bản <code>Frame/Desktop</code> → đổi tên <strong><code>Frame/Tablet</code></strong>, đặt <strong><code>W = 768px</code></strong> và chụp ảnh.</p>
+<p>4. <strong>Điểm cộng (+10):</strong> Hiện <code>Text/Hint 2</code> (<code>Ctrl + Shift + H</code>) để hiện <code>&quot;Vui lòng chọn khung giờ khác&quot;</code> — thẻ 2 tự cao thêm 1 dòng.</p></section>
+  </main>
+  <div class="toast" id="toast"></div>
+  <script>
+    const RAW_SVG = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1480\" height=\"840\" viewBox=\"0 0 1480 840\">\n  <defs>\n    <pattern id=\"dotgrid\" width=\"24\" height=\"24\" patternUnits=\"userSpaceOnUse\">\n      <circle cx=\"2\" cy=\"2\" r=\"1.2\" fill=\"#CBD5E1\"/>\n    </pattern>\n    <marker id=\"arrow\" markerWidth=\"10\" markerHeight=\"8\" refX=\"9\" refY=\"4\" orient=\"auto\">\n      <polygon points=\"0 0, 10 4, 0 8\" fill=\"#EF4444\"/>\n    </marker>\n  </defs>\n  <rect width=\"1480\" height=\"840\" fill=\"#F1F5F9\"/>\n  <rect width=\"1480\" height=\"840\" fill=\"url(#dotgrid)\"/>\n  <rect x=\"24\" y=\"16\" width=\"1432\" height=\"56\" rx=\"10\" fill=\"#0F172A\"/>\n  <text x=\"44\" y=\"41\" font-family=\"'Inter', 'Segoe UI', Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#FFFFFF\">[T\u00ean L\u1edbp]_IT103_Session05_Ex02</text>\n  <text x=\"44\" y=\"61\" font-family=\"'Inter', 'Segoe UI', Arial, sans-serif\" font-size=\"12.5\" fill=\"#CBD5E1\">B\u00e0i 5.2: Responsive Card Fill container (1136px \u2194 704px) &amp; Swap instance</text>\n  <rect x=\"24\" y=\"82\" width=\"642.0\" height=\"26\" rx=\"6\" fill=\"#1E293B\"/>\n  <text x=\"38\" y=\"100\" font-family=\"'Inter', 'Segoe UI', Arial, sans-serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#FFFFFF\" text-anchor=\"start\">Frame/Desktop (1200px -&gt; Th\u1ebb 1136px) &amp; Frame/Tablet (768px -&gt; Th\u1ebb 704px)</text>\n  <rect x=\"24\" y=\"112\" width=\"860\" height=\"700\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#CBD5E1\" stroke-width=\"1.6\"/>\n  <text x=\"48\" y=\"146\" font-family=\"'Inter', 'Segoe UI', Arial, sans-serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#0F172A\" text-anchor=\"start\">\u1ea2nh B\u01b0\u1edbc 3 \u2014 Frame/Tablet (W = 768px, Padding 32 -&gt; 2 th\u1ebb t\u1ef1 co c\u00f2n 704px)</text>\n  <rect x=\"48\" y=\"160\" width=\"620\" height=\"440\" rx=\"12\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"1.8\"/>\n  <rect x=\"72\" y=\"184\" width=\"572\" height=\"172\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"92\" y=\"218\" font-family=\"'Inter', 'Segoe UI', Arial, sans-serif\" font-size=\"14.5\" font-weight=\"bold\" fill=\"#0F172A\" text-anchor=\"start\">Card/Appointment 1 \u2014 B\u00e0 Tr\u1ea7n Th\u1ecb Lan (73 tu\u1ed5i \u2022 C\u00f3 BHYT)</text>\n  <text x=\"92\" y=\"244\" font-family=\"'Inter', 'Segoe UI', Arial, sans-serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#475569\" text-anchor=\"start\">Khung gi\u1edd c\u00f2n ch\u1ed7 (3/5) \u2022 Ph\u00ed kh\u00e1m: 40.000\u0111</text>\n  <text x=\"92\" y=\"270\" font-family=\"'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace\" font-size=\"12\" font-weight=\"bold\" fill=\"#059669\" text-anchor=\"start\">W trong Frame/Desktop: 1136px  |  W trong Frame/Tablet: 704px</text>\n  <rect x=\"468\" y=\"294\" width=\"156\" height=\"44\" rx=\"8\" fill=\"#10B981\"/>\n  <text x=\"546\" y=\"321\" font-family=\"'Inter', 'Segoe UI', Arial, sans-serif\" font-size=\"13.5\" font-weight=\"bold\" fill=\"#0F172A\" text-anchor=\"middle\">Ti\u1ebfp nh\u1eadn</text>\n  <rect x=\"72\" y=\"376\" width=\"572\" height=\"200\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#CBD5E1\" stroke-width=\"1.4\"/>\n  <text x=\"92\" y=\"410\" font-family=\"'Inter', 'Segoe UI', Arial, sans-serif\" font-size=\"14.5\" font-weight=\"bold\" fill=\"#0F172A\" text-anchor=\"start\">Card/Appointment 2 \u2014 Anh L\u00ea Qu\u1ed1c B\u1ea3o (Kh\u00f4ng c\u00f3 BHYT)</text>\n  <text x=\"92\" y=\"436\" font-family=\"'Inter', 'Segoe UI', Arial, sans-serif\" font-size=\"12.5\" font-weight=\"normal\" fill=\"#DC2626\" text-anchor=\"start\">Khung gi\u1edd \u0110\u00c3 \u0110\u1ea6Y (5/5) \u2022 Ph\u00ed kh\u00e1m: 200.000\u0111</text>\n  <text x=\"92\" y=\"468\" font-family=\"'Inter', 'Segoe UI', Arial, sans-serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#059669\" text-anchor=\"start\">Bonus (+10) Text/Hint 2 (Ctrl+Shift+H): Vui l\u00f2ng ch\u1ecdn khung gi\u1edd kh\u00e1c</text>\n  <rect x=\"438\" y=\"512\" width=\"186\" height=\"44\" rx=\"8\" fill=\"#E2E8F0\" stroke=\"#94A3B8\" stroke-width=\"1\"/>\n  <text x=\"531\" y=\"539\" font-family=\"'Inter', 'Segoe UI', Arial, sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#475569\" text-anchor=\"middle\">Khung gi\u1edd \u0111\u00e3 \u0111\u1ea7y</text>\n  <rect x=\"908\" y=\"82\" width=\"285.0\" height=\"26\" rx=\"6\" fill=\"#1E293B\"/>\n  <text x=\"922\" y=\"100\" font-family=\"'Inter', 'Segoe UI', Arial, sans-serif\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#FFFFFF\" text-anchor=\"start\">\u0110\u00e1p \u00e1n s\u1ed1 \u0111o W &amp; Tr\u00ecnh t\u1ef1 BT02</text>\n  <rect x=\"908\" y=\"112\" width=\"548\" height=\"700\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#CBD5E1\" stroke-width=\"1.6\"/>\n  <rect x=\"926\" y=\"142\" width=\"512\" height=\"234\" rx=\"8\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.2\"/>\n  <rect x=\"926\" y=\"142\" width=\"5\" height=\"234\" rx=\"2\" fill=\"#0F172A\"/>\n  <text x=\"942\" y=\"166\" font-family=\"'Inter', 'Segoe UI', Arial, sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0F172A\" text-anchor=\"start\">S\u1ed1 \u0111o W c\u1ee7a Card/Appointment 1 n\u1ed9p LMS ([VERIFIED])</text>\n  <text x=\"942\" y=\"187\" font-family=\"'Inter', 'Segoe UI', Arial, sans-serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1E293B\" text-anchor=\"start\">\u2022 Trong Frame/Desktop (1200px, l\u1ec1 32px): W c\u1ee7a</text>\n  <text x=\"942\" y=\"205\" font-family=\"'Inter', 'Segoe UI', Arial, sans-serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1E293B\" text-anchor=\"start\">   Card/Appointment 1 = 1136px (1200 - 2 \u00d7 32).</text>\n  <text x=\"942\" y=\"223\" font-family=\"'Inter', 'Segoe UI', Arial, sans-serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1E293B\" text-anchor=\"start\">\u2022 Trong Frame/Tablet (768px, l\u1ec1 32px): W c\u1ee7a</text>\n  <text x=\"942\" y=\"241\" font-family=\"'Inter', 'Segoe UI', Arial, sans-serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1E293B\" text-anchor=\"start\">   Card/Appointment 1 = 704px (768 - 2 \u00d7 32).</text>\n  <text x=\"942\" y=\"259\" font-family=\"'Inter', 'Segoe UI', Arial, sans-serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1E293B\" text-anchor=\"start\">\u2022 B\u01b0\u1edbc 2: Swap instance Button 2 t\u1eeb Accept -&gt; Full</text>\n  <text x=\"942\" y=\"277\" font-family=\"'Inter', 'Segoe UI', Arial, sans-serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1E293B\" text-anchor=\"start\">   (m\u00e0u x\u00e1m &#x27;Khung gi\u1edd \u0111\u00e3 \u0111\u1ea7y&#x27;).</text>\n  <text x=\"942\" y=\"295\" font-family=\"'Inter', 'Segoe UI', Arial, sans-serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1E293B\" text-anchor=\"start\">\u2022 \u0110i\u1ec3m c\u1ed9ng (+10): Trong Frame/Tablet, m\u1edf</text>\n  <text x=\"942\" y=\"313\" font-family=\"'Inter', 'Segoe UI', Arial, sans-serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1E293B\" text-anchor=\"start\">   Card/Appointment 2 &gt; Row/Footer 2 &gt; Column/Fee 2 -&gt;</text>\n  <text x=\"942\" y=\"331\" font-family=\"'Inter', 'Segoe UI', Arial, sans-serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1E293B\" text-anchor=\"start\">   ch\u1ecdn Text/Hint 2 -&gt; Ctrl + Shift + H \u0111\u1ec3 hi\u1ec7n &#x27;Vui l\u00f2ng</text>\n  <text x=\"942\" y=\"349\" font-family=\"'Inter', 'Segoe UI', Arial, sans-serif\" font-size=\"11.5\" font-weight=\"normal\" fill=\"#1E293B\" text-anchor=\"start\">   ch\u1ecdn khung gi\u1edd kh\u00e1c&#x27;, th\u1ebb t\u1ef1 cao th\u00eam 1 d\u00f2ng.</text>\n</svg>\n", RAW_MD = "# [T\u00ean L\u1edbp]_IT103_Session05_Ex02 \u2014 S\u1eeda hai th\u1ebb ti\u1ebfp nh\u1eadn kh\u00e1m b\u1ec7nh cho Desktop v\u00e0 Tablet\n\n- **M\u00e3 b\u00e0i:** `6af12b0ca9ae4dd12ebf343c` | **\u0110\u1ed9 kh\u00f3:** `MEDIUM`\n- **File m\u1eabu Figma:** [M\u1edf node BT02](https://www.figma.com/design/D36DvIyVPIwcc3nurKXLij/IT103-BTVN---File-mau-S04-S08?node-id=27-5124) *(Duplicate \u2192 \u0111\u1eb7t t\u00ean `[T\u00ean L\u1edbp]_IT103_Session05_Ex02`)*\n\n## \u0110\u00e1p \u00e1n s\u1ed1 \u0111o n\u1ed9p LMS (`[VERIFIED]`)\n- `W` c\u1ee7a `Card/Appointment 1` trong **`Frame/Desktop`** (`1200px`): **`1136px`** *(1200 \u2212 2 \u00d7 32)*.\n- `W` c\u1ee7a `Card/Appointment 1` trong **`Frame/Tablet`** (`768px`): **`704px`** *(768 \u2212 2 \u00d7 32)*.\n\n## T\u00f3m t\u1eaft thao t\u00e1c & \u0110i\u1ec3m c\u1ed9ng (+10)\n1. Ch\u1ecdn c\u1ea3 `Card/Appointment 1` v\u00e0 `Card/Appointment 2` \u2192 **`W: Fill container`**.\n2. Ch\u1ecdn `Button 2` trong `Card/Appointment 2` \u2192 **Swap instance** `Accept` \u2192 **`Full`** (`Khung gi\u1edd \u0111\u00e3 \u0111\u1ea7y`).\n3. Nh\u00e2n b\u1ea3n `Frame/Desktop` \u2192 \u0111\u1ed5i t\u00ean **`Frame/Tablet`**, \u0111\u1eb7t **`W = 768px`** v\u00e0 ch\u1ee5p \u1ea3nh.\n4. **\u0110i\u1ec3m c\u1ed9ng (+10):** Hi\u1ec7n `Text/Hint 2` (`Ctrl + Shift + H`) \u0111\u1ec3 hi\u1ec7n `\"Vui l\u00f2ng ch\u1ecdn khung gi\u1edd kh\u00e1c\"` \u2014 th\u1ebb 2 t\u1ef1 cao th\u00eam 1 d\u00f2ng.\n";
+    function getCls() { return (localStorage.getItem('it103_class_name') || '').trim(); }
+    function applyCls(c) { const t = c || '[Tên Lớp]'; document.getElementById('svgContainer').innerHTML = RAW_SVG.replaceAll('[Tên Lớp]', t); document.getElementById('boardTitle').textContent = '[Tên Lớp]_IT103_Session05_Ex02'.replace('[Tên Lớp]', t); }
+    const inp = document.getElementById('classInput'); inp.value = getCls(); applyCls(inp.value);
+    inp.addEventListener('input', e => { localStorage.setItem('it103_class_name', e.target.value.trim()); applyCls(e.target.value.trim()); });
+    function toast(m) { const el = document.getElementById('toast'); el.textContent = m; el.style.display = 'block'; setTimeout(() => el.style.display = 'none', 2500); }
+    async function copySvg() { await navigator.clipboard.writeText(RAW_SVG.replaceAll('[Tên Lớp]', getCls() || '[Tên Lớp]')); toast('Đã copy SVG!'); }
+    async function copyMd() { await navigator.clipboard.writeText(RAW_MD.replaceAll('[Tên Lớp]', getCls() || '[Tên Lớp]')); toast('Đã copy đáp án LMS!'); }
+  </script>
+</body>
+</html>

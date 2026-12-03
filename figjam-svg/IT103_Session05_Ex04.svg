@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="880" viewBox="0 0 1480 880">
+  <defs>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#CBD5E1"/>
+    </pattern>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <polygon points="0 0, 10 4, 0 8" fill="#EF4444"/>
+    </marker>
+  </defs>
+  <rect width="1480" height="880" fill="#F1F5F9"/>
+  <rect width="1480" height="880" fill="url(#dotgrid)"/>
+  <rect x="24" y="16" width="1432" height="56" rx="10" fill="#0F172A"/>
+  <text x="44" y="41" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">[Tên Lớp]_IT103_Session05_Ex04</text>
+  <text x="44" y="61" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#CBD5E1">Bài 5.4: So sánh 1 hàng ngang Fixed vs Xếp dọc Fill trên Mobile 343px</text>
+  <rect x="24" y="82" width="582.5" height="26" rx="6" fill="#1E293B"/>
+  <text x="38" y="100" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="start">So sánh Card/Slot A vs Card/Slot B ở W = 343px với tên vật tư dài</text>
+  <rect x="24" y="112" width="820" height="740" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <text x="48" y="146" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="bold" fill="#DC2626" text-anchor="start">Card/Slot A (W = 343px, 2 tầng Auto Layout) — Mất 2 phần tử &amp; cắt tên vật tư!</text>
+  <rect x="48" y="158" width="343" height="64" rx="10" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.8"/>
+  <text x="64" y="196" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#0F172A" text-anchor="start">08:00 - 09:00</text>
+  <text x="170" y="196" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#475569" text-anchor="start">Bộ dụng cụ khám tai mũi họn...</text>
+  <text x="48" y="256" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="bold" fill="#059669" text-anchor="start">Card/Slot B (W = 343px, 3 tầng Auto Layout) — Đủ mọi phần tử, tên dài xuống 2 dòng!</text>
+  <rect x="48" y="268" width="343" height="204" rx="10" fill="#FFFFFF" stroke="#059669" stroke-width="2"/>
+  <text x="64" y="298" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="start">08:00 - 09:00</text>
+  <rect x="286" y="278" width="88" height="26" rx="13" fill="#FEE2E2"/>
+  <text x="330" y="296" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#B91C1C" text-anchor="middle">Thiếu 1 kit</text>
+  <text x="64" y="326" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">Bộ dụng cụ khám tai mũi họng dùng một</text>
+  <text x="64" y="344" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">lần, gói 10 chiếc, tiệt trùng</text>
+  <text x="64" y="370" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#64748B" text-anchor="start">Tồn 4 kit, cần 5 kit. Nhập thêm hoặc chuyển kit từ</text>
+  <text x="64" y="386" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#64748B" text-anchor="start">kho phụ.</text>
+  <rect x="64" y="404" width="311" height="48" rx="8" fill="#E2E8F0"/>
+  <text x="219.5" y="433" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#64748B" text-anchor="middle">Xuất kho (Đã khóa)</text>
+  <rect x="424" y="158" width="396" height="220" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="424" y="158" width="396" height="34" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="438" y="180" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">Đếm tầng Auto Layout từ Thẻ -&gt; &#x27;Thiếu 1 kit&#x27;</text>
+  <text x="438" y="212" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">⊞ Card/Slot A  [Tầng 1]</text>
+  <text x="456" y="236" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="start">⊞ Badge/Status A  [Tầng 2] -&gt; Tổng: 2 tầng</text>
+  <text x="474" y="260" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="start">T Text status A (&#x27;Thiếu 1 kit&#x27;)</text>
+  <text x="438" y="284" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">⊞ Card/Slot B  [Tầng 1]</text>
+  <text x="456" y="308" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="start">⊞ Row/Top B  [Tầng 2 — tầng thêm vào]</text>
+  <text x="474" y="332" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="start">⊞ Badge/Status B  [Tầng 3] -&gt; Tổng: 3 tầng</text>
+  <text x="492" y="356" font-family="'JetBrains Mono', 'Roboto Mono', Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="start">T Text status B (&#x27;Thiếu 1 kit&#x27;)</text>
+  <rect x="868" y="82" width="446.5" height="26" rx="6" fill="#1E293B"/>
+  <text x="882" y="100" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="start">Bảng so sánh, Câu trả lời 2 câu &amp; Điểm cộng (+10)</text>
+  <rect x="868" y="112" width="588" height="740" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <rect x="886" y="140" width="552" height="216" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="886" y="140" width="5" height="216" rx="2" fill="#0F172A"/>
+  <text x="902" y="164" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">Bảng so sánh điền nộp LMS ([VERIFIED] từ ảnh mẫu ex04_h4)</text>
+  <text x="902" y="185" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">1. Số tầng Auto Layout (từ thẻ -&gt; &#x27;Thiếu 1 kit&#x27;): Cấu trúc</text>
+  <text x="902" y="203" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   A = 2 tầng | Cấu trúc B = 3 tầng.</text>
+  <text x="902" y="221" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">2. Ở 343px, mất mấy phần tử: Cấu trúc A = mất 2 phần tử</text>
+  <text x="902" y="239" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   (nhãn &#x27;Thiếu 1 kit&#x27; và nút &#x27;Xuất kho&#x27;) | Cấu trúc B = 0</text>
+  <text x="902" y="257" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   phần tử (hiện đủ).</text>
+  <text x="902" y="275" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">3. Tên dài: Cấu trúc A = Bị cắt | Cấu trúc B = Đọc đủ (tự</text>
+  <text x="902" y="293" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   xuống 2 dòng).</text>
+  <text x="902" y="311" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">4. H của Card/Slot B ở 343px với tên dài: ≈ 204px [LIKELY</text>
+  <text x="902" y="329" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   — đọc chính xác ô H trên bản sao Figma sau Bước 2].</text>
+  <rect x="886" y="368" width="552" height="198" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="886" y="368" width="5" height="198" rx="2" fill="#0F172A"/>
+  <text x="902" y="392" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">Trả lời đúng 2 câu nộp LMS</text>
+  <text x="902" y="413" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">1. Cho màn hình điện thoại (343px) của điều dưỡng kho, tôi</text>
+  <text x="902" y="431" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   chọn Cấu trúc B (xếp dọc với các hàng con Fill container)</text>
+  <text x="902" y="449" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   vì nó giữ nguyên trọn vẹn mọi thông tin cảnh báo và nút</text>
+  <text x="902" y="467" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   thao tác dù màn hình hẹp hay tên vật tư rất dài.</text>
+  <text x="902" y="485" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">2. Bằng chứng từ bảng là ở bề rộng 343px, Cấu trúc B mất 0</text>
+  <text x="902" y="503" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   phần tử và đọc đủ 100% tên vật tư dài, trong khi Cấu trúc</text>
+  <text x="902" y="521" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   A làm biến mất tới 2 phần tử quan trọng (nhãn &#x27;Thiếu 1</text>
+  <text x="902" y="539" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   kit&#x27; và nút &#x27;Xuất kho&#x27;) và cắt cụt tên vật tư.</text>
+  <rect x="886" y="578" width="552" height="144" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="886" y="578" width="5" height="144" rx="2" fill="#0F172A"/>
+  <text x="902" y="602" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">Điểm cộng (+10): Tính toán khung 09:00 – 10:00</text>
+  <text x="902" y="623" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Khung 08:00 bị khóa nên không trừ kho -&gt; kho vẫn còn</text>
+  <text x="902" y="641" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   nguyên 4 kit.</text>
+  <text x="902" y="659" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Khung 09:00 – 10:00 cần 3 kit (cho 3 bệnh nhân). Vì tồn 4</text>
+  <text x="902" y="677" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   kit ≥ 3 kit -&gt; CÓ xuất được, và xuất xong kho còn lại: 4 -</text>
+  <text x="902" y="695" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   3 = 1 kit.</text>
+</svg>

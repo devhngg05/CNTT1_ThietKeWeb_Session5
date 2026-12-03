@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="920" viewBox="0 0 1480 920">
+  <defs>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#CBD5E1"/>
+    </pattern>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <polygon points="0 0, 10 4, 0 8" fill="#EF4444"/>
+    </marker>
+  </defs>
+  <rect width="1480" height="920" fill="#F1F5F9"/>
+  <rect width="1480" height="920" fill="url(#dotgrid)"/>
+  <rect x="24" y="16" width="1432" height="56" rx="10" fill="#0F172A"/>
+  <text x="44" y="41" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">[Tên Lớp]_IT103_Session05_Ex05</text>
+  <text x="44" y="61" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#CBD5E1">Bài 5.5: Responsive Desktop 1440px -&gt; Mobile 375px (Horizontal -&gt; Vertical Auto Layout)</text>
+  <rect x="24" y="82" width="812.0" height="26" rx="6" fill="#1E293B"/>
+  <text x="38" y="100" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="start">Frame/Mobile (375px, Padding 16 -&gt; Khối con 343px): Có BHYT (155k) &amp; Bonus Không BHYT (435k)</text>
+  <rect x="24" y="112" width="860" height="780" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <text x="48" y="146" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">Ảnh Bước 4 — Frame/Mobile (Có BHYT: 155.000đ)</text>
+  <rect x="48" y="158" width="375" height="580" rx="16" fill="#F8FAFC" stroke="#0F172A" stroke-width="1.8"/>
+  <text x="64" y="192" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="bold" fill="#0F172A" text-anchor="start">Thanh toán viện phí (375px)</text>
+  <rect x="64" y="212" width="343" height="212" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="80" y="240" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">Table/Cost (W = 343px Fill)</text>
+  <text x="80" y="274" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#334155" text-anchor="start">Khám chuyên khoa</text>
+  <text x="391" y="274" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="end">200.000đ</text>
+  <text x="80" y="310" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#334155" text-anchor="start">Xét nghiệm máu</text>
+  <text x="391" y="310" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="end">150.000đ</text>
+  <text x="80" y="346" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#059669" text-anchor="start">BHYT chi trả (80%)</text>
+  <text x="391" y="346" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#059669" text-anchor="end">-280.000đ</text>
+  <text x="80" y="382" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#334155" text-anchor="start">Thuốc ngoài danh mục</text>
+  <text x="391" y="382" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="end">85.000đ</text>
+  <rect x="64" y="440" width="343" height="148" rx="12" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.5"/>
+  <text x="80" y="470" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="normal" fill="#64748B" text-anchor="start">Panel/Summary (Row/Content: Vertical)</text>
+  <text x="80" y="504" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="start">Tổng phải trả</text>
+  <text x="391" y="506" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="bold" fill="#0F172A" text-anchor="end">155.000đ</text>
+  <rect x="80" y="524" width="311" height="48" rx="8" fill="#2563EB"/>
+  <text x="235.5" y="554" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Thanh toán • 155.000đ</text>
+  <text x="464" y="146" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="bold" fill="#059669" text-anchor="start">Điểm cộng (+10) — Không có BHYT (Xóa Row/Cost 3 -&gt; 435.000đ)</text>
+  <rect x="464" y="158" width="375" height="580" rx="16" fill="#F8FAFC" stroke="#059669" stroke-width="1.8"/>
+  <text x="480" y="192" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="bold" fill="#0F172A" text-anchor="start">Thanh toán viện phí (Không BHYT)</text>
+  <rect x="480" y="212" width="343" height="176" rx="12" fill="#FFFFFF" stroke="#059669" stroke-width="1.3"/>
+  <text x="496" y="240" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#065F46" text-anchor="start">Table/Cost (Tự ngắn lại sau khi xóa BHYT!)</text>
+  <text x="496" y="274" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#334155" text-anchor="start">Khám chuyên khoa</text>
+  <text x="807" y="274" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="end">200.000đ</text>
+  <text x="496" y="310" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#334155" text-anchor="start">Xét nghiệm máu</text>
+  <text x="807" y="310" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="end">150.000đ</text>
+  <text x="496" y="346" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#334155" text-anchor="start">Thuốc ngoài danh mục</text>
+  <text x="807" y="346" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="end">85.000đ</text>
+  <rect x="480" y="404" width="343" height="148" rx="12" fill="#FFFFFF" stroke="#059669" stroke-width="1.5"/>
+  <text x="496" y="434" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="normal" fill="#059669" text-anchor="start">Panel/Summary tự kéo lên sát bảng</text>
+  <text x="496" y="468" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="start">Tổng phải trả</text>
+  <text x="807" y="470" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="bold" fill="#0F172A" text-anchor="end">435.000đ</text>
+  <rect x="496" y="488" width="311" height="48" rx="8" fill="#2563EB"/>
+  <text x="651.5" y="518" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Thanh toán • 435.000đ</text>
+  <rect x="908" y="82" width="361.5" height="26" rx="6" fill="#1E293B"/>
+  <text x="922" y="100" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="start">Trả lời 2 câu nộp LMS &amp; Điểm cộng (+10)</text>
+  <rect x="908" y="112" width="548" height="780" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <rect x="926" y="142" width="512" height="324" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="926" y="142" width="5" height="324" rx="2" fill="#0F172A"/>
+  <text x="942" y="166" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">Đáp án 2 câu hỏi bắt buộc BT05</text>
+  <text x="942" y="187" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Câu 1 (Thuộc tính đổi ở Bước 2 &amp; Vì sao không cần vẽ</text>
+  <text x="942" y="205" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   lại bảng): Ở Bước 2, tôi đổi hướng dòng chảy (Flow /</text>
+  <text x="942" y="223" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   Direction) của Row/Content từ Horizontal (ngang) sang</text>
+  <text x="942" y="241" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   Vertical (dọc). Không cần vẽ lại Table/Cost vì bảng và</text>
+  <text x="942" y="259" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   các dòng chi phí bên trong đã được cài sẵn Auto Layout</text>
+  <text x="942" y="277" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   với Fill container nên tự động co giãn vừa khít 343px</text>
+  <text x="942" y="295" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   (375 - 2×16) ngay khi đổi hướng và đổi lề.</text>
+  <text x="942" y="313" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Câu 2 (Tổng phải trả nếu bệnh nhân KHÔNG có BHYT):</text>
+  <text x="942" y="331" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   200.000đ (tiền khám) + 150.000đ (xét nghiệm) + 85.000đ</text>
+  <text x="942" y="349" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   (thuốc ngoài danh mục) = 435.000đ (tăng thêm đúng</text>
+  <text x="942" y="367" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   280.000đ so với 155.000đ khi có BHYT).</text>
+  <text x="942" y="385" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">• Điểm cộng (+10): Xóa Row/Cost 3 (Delete) trong</text>
+  <text x="942" y="403" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   Table/Cost, sửa Text/Total và Text/PayLabel thành</text>
+  <text x="942" y="421" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   &#x27;435.000đ&#x27; -&gt; bảng tự ngắn lại 1 dòng, Panel/Summary</text>
+  <text x="942" y="439" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#1E293B" text-anchor="start">   tự kéo lên gọn gàng.</text>
+</svg>

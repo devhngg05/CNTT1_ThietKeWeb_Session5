@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tổng hợp 5 BTVN Session 05 — Thực chiến Auto Layout &amp; AI Assets (IT103)</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Inter", "Segoe UI", system-ui, Arial, sans-serif; background: #f1f5f9; color: #0f172a; }
+    header { background: #0f172a; color: #fff; padding: 28px 24px; }
+    .wrap { max-width: 1280px; margin: 0 auto; }
+    h1 { margin: 0 0 8px; font-size: 24px; }
+    .sub { color: #cbd5e1; font-size: 14px; margin-bottom: 18px; }
+    .class-bar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; background: #1e293b; padding: 12px 16px; border-radius: 10px; border: 1px solid #334155; }
+    .class-bar input { padding: 8px 12px; border-radius: 6px; border: 1px solid #64748b; font-size: 14px; width: 240px; }
+    main { max-width: 1280px; margin: 24px auto 56px; padding: 0 20px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(390px, 1fr)); gap: 18px; }
+    .card { background: #fff; border: 1px solid #cbd5e1; border-radius: 12px; padding: 18px; display: flex; flex-direction: column; justify-content: space-between; }
+    .card-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+    .diff { color: #fff; font-size: 11.5px; font-weight: 700; padding: 3px 9px; border-radius: 999px; }
+    .board-code { font-size: 12px; background: #f1f5f9; padding: 3px 7px; border-radius: 5px; color: #334155; }
+    .card h3 { margin: 6px 0 14px; font-size: 16px; line-height: 1.4; }
+    .links { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .btn { padding: 7px 11px; font-size: 12.5px; font-weight: 600; border-radius: 7px; border: 1px solid #cbd5e1; background: #f8fafc; color: #0f172a; cursor: pointer; text-decoration: none; }
+    .btn.primary { background: #10b981; color: #0f172a; border-color: #059669; font-weight: 700; }
+    .btn.figma { background: #7c3aed; color: #fff; border-color: #6d28d9; }
+    .file-links { font-size: 12.5px; color: #64748b; border-top: 1px solid #f1f5f9; padding-top: 10px; }
+    .file-links a { color: #2563eb; text-decoration: none; font-weight: 500; }
+    .toast { position: fixed; bottom: 20px; right: 20px; background: #0f172a; color: #fff; padding: 11px 18px; border-radius: 8px; font-size: 13.5px; display: none; }
+  </style>
+</head>
+<body>
+  <header><div class="wrap">
+    <h1>Session 05: Thực chiến Auto Layout và AI Assets — Trọn bộ 5 Bài tập (Ex01 → Ex05)</h1>
+    <div class="sub">Đã xác thực trực tiếp từ ảnh Figma mẫu: Ex02 (1136px / 704px), Ex03 (Q-002 Chị Đỗ Thu Hà sai 40k -> 200k; Queue 692px; 5 ô 112px), Ex04 (2 tầng vs 3 tầng; Bonus còn 1 kit), Ex05 (Không BHYT = 435.000đ).</div>
+    <div class="class-bar"><label for="clsName"><strong>Tên Lớp:</strong></label><input id="clsName" type="text" placeholder="Nhập tên lớp (VD: KS24A)..." /><span style="font-size:13px;color:#cbd5e1;">Tự động cập nhật <code>[Tên Lớp]_IT103_Session05_Ex01..Ex05</code>.</span></div>
+  </div></header>
+  <main><div class="grid">
+        <div class="card">
+          <div class="card-top"><span class="diff" style="background:#059669">5.1 • EASY</span><code class="board-code" data-template="[Tên Lớp]_IT103_Session05_Ex01">[Tên Lớp]_IT103_Session05_Ex01</code></div>
+          <h3>Lắp thẻ đặt lịch bác sĩ bằng ba tầng Auto Layout</h3>
+          <div class="links">
+            <a class="btn primary" href="html-boards/IT103_Session05_Ex01.html">Xem Chi tiết &amp; Đáp án</a>
+            <a class="btn figma" href="https://www.figma.com/design/D36DvIyVPIwcc3nurKXLij/IT103-BTVN---File-mau-S04-S08?node-id=27-4222" target="_blank" rel="noopener noreferrer">File mẫu Figma ↗</a>
+            <button class="btn" onclick="copyMd('Ex01')">Copy Đáp án LMS</button>
+          </div>
+          <div class="file-links">
+            <a href="figjam-svg/IT103_Session05_Ex01.svg" download>Tải .SVG</a> •
+            <a href="markdown-notion/IT103_Session05_Ex01.md" download>Tải .MD</a> •
+            <a href="google-docs/IT103_Session05_Ex01.docx" download>Tải .DOCX</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-top"><span class="diff" style="background:#d97706">5.2 • MEDIUM</span><code class="board-code" data-template="[Tên Lớp]_IT103_Session05_Ex02">[Tên Lớp]_IT103_Session05_Ex02</code></div>
+          <h3>Sửa hai thẻ tiếp nhận khám bệnh cho Desktop và Tablet</h3>
+          <div class="links">
+            <a class="btn primary" href="html-boards/IT103_Session05_Ex02.html">Xem Chi tiết &amp; Đáp án</a>
+            <a class="btn figma" href="https://www.figma.com/design/D36DvIyVPIwcc3nurKXLij/IT103-BTVN---File-mau-S04-S08?node-id=27-5124" target="_blank" rel="noopener noreferrer">File mẫu Figma ↗</a>
+            <button class="btn" onclick="copyMd('Ex02')">Copy Đáp án LMS</button>
+          </div>
+          <div class="file-links">
+            <a href="figjam-svg/IT103_Session05_Ex02.svg" download>Tải .SVG</a> •
+            <a href="markdown-notion/IT103_Session05_Ex02.md" download>Tải .MD</a> •
+            <a href="google-docs/IT103_Session05_Ex02.docx" download>Tải .DOCX</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-top"><span class="diff" style="background:#0284c7">5.3 • FAIR</span><code class="board-code" data-template="[Tên Lớp]_IT103_Session05_Ex03">[Tên Lớp]_IT103_Session05_Ex03</code></div>
+          <h3>Sửa bảng điều phối hàng chờ khám bệnh và kiểm nội dung AI viết</h3>
+          <div class="links">
+            <a class="btn primary" href="html-boards/IT103_Session05_Ex03.html">Xem Chi tiết &amp; Đáp án</a>
+            <a class="btn figma" href="https://www.figma.com/design/D36DvIyVPIwcc3nurKXLij/IT103-BTVN---File-mau-S04-S08?node-id=27-4775" target="_blank" rel="noopener noreferrer">File mẫu Figma ↗</a>
+            <button class="btn" onclick="copyMd('Ex03')">Copy Đáp án LMS</button>
+          </div>
+          <div class="file-links">
+            <a href="figjam-svg/IT103_Session05_Ex03.svg" download>Tải .SVG</a> •
+            <a href="markdown-notion/IT103_Session05_Ex03.md" download>Tải .MD</a> •
+            <a href="google-docs/IT103_Session05_Ex03.docx" download>Tải .DOCX</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-top"><span class="diff" style="background:#2563eb">5.4 • GOOD</span><code class="board-code" data-template="[Tên Lớp]_IT103_Session05_Ex04">[Tên Lớp]_IT103_Session05_Ex04</code></div>
+          <h3>So sánh hai cấu trúc Auto Layout của thẻ xuất kho vật tư</h3>
+          <div class="links">
+            <a class="btn primary" href="html-boards/IT103_Session05_Ex04.html">Xem Chi tiết &amp; Đáp án</a>
+            <a class="btn figma" href="https://www.figma.com/design/D36DvIyVPIwcc3nurKXLij/IT103-BTVN---File-mau-S04-S08?node-id=27-4861" target="_blank" rel="noopener noreferrer">File mẫu Figma ↗</a>
+            <button class="btn" onclick="copyMd('Ex04')">Copy Đáp án LMS</button>
+          </div>
+          <div class="file-links">
+            <a href="figjam-svg/IT103_Session05_Ex04.svg" download>Tải .SVG</a> •
+            <a href="markdown-notion/IT103_Session05_Ex04.md" download>Tải .MD</a> •
+            <a href="google-docs/IT103_Session05_Ex04.docx" download>Tải .DOCX</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-top"><span class="diff" style="background:#7c3aed">5.5 • EXCELLENT</span><code class="board-code" data-template="[Tên Lớp]_IT103_Session05_Ex05">[Tên Lớp]_IT103_Session05_Ex05</code></div>
+          <h3>Làm bản Mobile cho màn hình thanh toán viện phí từ bản Desktop</h3>
+          <div class="links">
+            <a class="btn primary" href="html-boards/IT103_Session05_Ex05.html">Xem Chi tiết &amp; Đáp án</a>
+            <a class="btn figma" href="https://www.figma.com/design/D36DvIyVPIwcc3nurKXLij/IT103-BTVN---File-mau-S04-S08?node-id=28-5299" target="_blank" rel="noopener noreferrer">File mẫu Figma ↗</a>
+            <button class="btn" onclick="copyMd('Ex05')">Copy Đáp án LMS</button>
+          </div>
+          <div class="file-links">
+            <a href="figjam-svg/IT103_Session05_Ex05.svg" download>Tải .SVG</a> •
+            <a href="markdown-notion/IT103_Session05_Ex05.md" download>Tải .MD</a> •
+            <a href="google-docs/IT103_Session05_Ex05.docx" download>Tải .DOCX</a>
+          </div>
+        </div></div></main>
+  <div class="toast" id="toast"></div>
+  <script>
+    const MDS = {"Ex01": "# [T\u00ean L\u1edbp]_IT103_Session05_Ex01 \u2014 L\u1eafp th\u1ebb \u0111\u1eb7t l\u1ecbch b\u00e1c s\u0129 b\u1eb1ng ba t\u1ea7ng Auto Layout\n\n- **M\u00e3 b\u00e0i:** `6af12af6a9ae4dd12ebf322e` | **\u0110\u1ed9 kh\u00f3:** `EASY`\n- **File m\u1eabu Figma:** [M\u1edf node BT01](https://www.figma.com/design/D36DvIyVPIwcc3nurKXLij/IT103-BTVN---File-mau-S04-S08?node-id=27-4222) *(Duplicate \u2192 \u0111\u1eb7t t\u00ean `[T\u00ean L\u1edbp]_IT103_Session05_Ex01`)*\n\n## C\u00e2y 3 t\u1ea7ng Auto Layout & C\u00e0i \u0111\u1eb7t `Fill container`\n```text\nCard/DoctorBooking        (Vertical, Gap 16, Padding 16, W: 360 Fixed, H: Hug)\n\u251c\u2500 Row/DoctorProfile      (Horizontal, Gap 16, W: Fill container -> 328px)\n\u2502  \u251c\u2500 Avatar/Doctor       (48 \u00d7 48 Fixed)\n\u2502  \u2514\u2500 Column/DoctorMeta   (Vertical, Gap 8, W: Fill container)\n\u2502     \u251c\u2500 Text/DoctorName  (W: Fill container \u2014 th\u1eed t\u00ean d\u00e0i xu\u1ed1ng 2 d\u00f2ng)\n\u2502     \u2514\u2500 Text/Specialty   (W: Fill container)\n\u251c\u2500 Box/AppointmentInfo    (W: Fill container -> 328px)\n\u2514\u2500 Button/Book            (W: Fill container -> 328px)\n```\n- **\u0110i\u1ec3m c\u1ed9ng (+10):** \u0110\u1ed5i `W` c\u1ee7a `Card/DoctorBooking` l\u00ean **`480px`** \u2192 m\u1ecdi kh\u1ed1i con t\u1ef1 gi\u00e3n th\u00e0nh **`448px`** (`480 - 2 \u00d7 16`), ch\u1ee5p th\u00eam 1 \u1ea3nh.\n", "Ex02": "# [T\u00ean L\u1edbp]_IT103_Session05_Ex02 \u2014 S\u1eeda hai th\u1ebb ti\u1ebfp nh\u1eadn kh\u00e1m b\u1ec7nh cho Desktop v\u00e0 Tablet\n\n- **M\u00e3 b\u00e0i:** `6af12b0ca9ae4dd12ebf343c` | **\u0110\u1ed9 kh\u00f3:** `MEDIUM`\n- **File m\u1eabu Figma:** [M\u1edf node BT02](https://www.figma.com/design/D36DvIyVPIwcc3nurKXLij/IT103-BTVN---File-mau-S04-S08?node-id=27-5124) *(Duplicate \u2192 \u0111\u1eb7t t\u00ean `[T\u00ean L\u1edbp]_IT103_Session05_Ex02`)*\n\n## \u0110\u00e1p \u00e1n s\u1ed1 \u0111o n\u1ed9p LMS (`[VERIFIED]`)\n- `W` c\u1ee7a `Card/Appointment 1` trong **`Frame/Desktop`** (`1200px`): **`1136px`** *(1200 \u2212 2 \u00d7 32)*.\n- `W` c\u1ee7a `Card/Appointment 1` trong **`Frame/Tablet`** (`768px`): **`704px`** *(768 \u2212 2 \u00d7 32)*.\n\n## T\u00f3m t\u1eaft thao t\u00e1c & \u0110i\u1ec3m c\u1ed9ng (+10)\n1. Ch\u1ecdn c\u1ea3 `Card/Appointment 1` v\u00e0 `Card/Appointment 2` \u2192 **`W: Fill container`**.\n2. Ch\u1ecdn `Button 2` trong `Card/Appointment 2` \u2192 **Swap instance** `Accept` \u2192 **`Full`** (`Khung gi\u1edd \u0111\u00e3 \u0111\u1ea7y`).\n3. Nh\u00e2n b\u1ea3n `Frame/Desktop` \u2192 \u0111\u1ed5i t\u00ean **`Frame/Tablet`**, \u0111\u1eb7t **`W = 768px`** v\u00e0 ch\u1ee5p \u1ea3nh.\n4. **\u0110i\u1ec3m c\u1ed9ng (+10):** Hi\u1ec7n `Text/Hint 2` (`Ctrl + Shift + H`) \u0111\u1ec3 hi\u1ec7n `\"Vui l\u00f2ng ch\u1ecdn khung gi\u1edd kh\u00e1c\"` \u2014 th\u1ebb 2 t\u1ef1 cao th\u00eam 1 d\u00f2ng.\n", "Ex03": "# [T\u00ean L\u1edbp]_IT103_Session05_Ex03 \u2014 S\u1eeda b\u1ea3ng \u0111i\u1ec1u ph\u1ed1i h\u00e0ng ch\u1edd kh\u00e1m b\u1ec7nh v\u00e0 ki\u1ec3m n\u1ed9i dung AI vi\u1ebft\n\n- **M\u00e3 b\u00e0i:** `6af12b22a9ae4dd12ebf35a0` | **\u0110\u1ed9 kh\u00f3:** `FAIR`\n- **File m\u1eabu Figma:** [M\u1edf node BT03](https://www.figma.com/design/D36DvIyVPIwcc3nurKXLij/IT103-BTVN---File-mau-S04-S08?node-id=27-4775) *(Duplicate \u2192 \u0111\u1eb7t t\u00ean `[T\u00ean L\u1edbp]_IT103_Session05_Ex03`)*\n\n## Tr\u1ea3 l\u1eddi 2 c\u00e2u n\u1ed9p LMS (`[VERIFIED]` t\u1eeb file m\u1eabu)\n1. **C\u00e2u 1 (Th\u1ebb AI vi\u1ebft sai):** Th\u1ebb **`Q-002 Ch\u1ecb \u0110\u1ed7 Thu H\u00e0`** *(29 tu\u1ed5i, mang thai, **kh\u00f4ng c\u00f3 BHYT**)* b\u1ecb AI vi\u1ebft sai l\u00e0 **`Thu 40.000\u0111`** (AI nh\u1ea7m l\u1eabn nh\u00e3n `\u01afu ti\u00ean` l\u01b0\u1ee3t kh\u00e1m v\u1edbi ch\u1ebf \u0111\u1ed9 c\u00f3 BHYT). Theo quy t\u1eafc kh\u00f4ng c\u00f3 BHYT thu `200.000\u0111`, s\u1eeda l\u1ea1i th\u00e0nh **`Thu 200.000\u0111`**.\n2. **C\u00e2u 2 (C\u00e2u th\u00eam v\u00e0o Prompt):**\n   > *\"Quy t\u1eafc thu ph\u00ed: B\u1ec7nh nh\u00e2n c\u00f3 BHYT thu 40.000\u0111, kh\u00f4ng c\u00f3 BHYT thu 200.000\u0111; c\u00e1c tr\u01b0\u1eddng h\u1ee3p g\u1eafn nh\u00e3n \u01afu ti\u00ean l\u01b0\u1ee3t kh\u00e1m (mang thai, ng\u01b0\u1eddi cao tu\u1ed5i) nh\u01b0ng kh\u00f4ng c\u00f3 BHYT v\u1eabn b\u1eaft bu\u1ed9c thu \u0111\u1ee7 200.000\u0111.\"*\n\n## S\u1ed1 \u0111o ki\u1ec3m ch\u1ee9ng & \u0110i\u1ec3m c\u1ed9ng (+10)\n- `MainContainer = 1200px` \u2192 `Section/Queue` (`Fill container`) = **`692px`**, `Section/DoctorLoad` (`Fixed`) = **`420px`**.\n- `Row/Capacity Doctor 1` sau khi `Ctrl + D` `Slot 4` \u2192 \u0111\u1ee7 5 \u00f4 (`3` \u0111\u1eb7c, `2` r\u1ed7ng), `W = 5 \u00d7 16 + 4 \u00d7 8 =` **`112px`**.\n- **\u0110i\u1ec3m c\u1ed9ng (+10):** Hi\u1ec7n `Text/Suggest` (`Ctrl + Shift + H`) trong `Card/Doctor 2` \u2192 th\u1ebb t\u1ef1 cao th\u00eam.\n", "Ex04": "# [T\u00ean L\u1edbp]_IT103_Session05_Ex04 \u2014 So s\u00e1nh hai c\u1ea5u tr\u00fac Auto Layout c\u1ee7a th\u1ebb xu\u1ea5t kho v\u1eadt t\u01b0\n\n- **M\u00e3 b\u00e0i:** `6af12b39a9ae4dd12ebf36ae` | **\u0110\u1ed9 kh\u00f3:** `GOOD`\n- **File m\u1eabu Figma:** [M\u1edf node BT04](https://www.figma.com/design/D36DvIyVPIwcc3nurKXLij/IT103-BTVN---File-mau-S04-S08?node-id=27-4861) *(Duplicate \u2192 \u0111\u1eb7t t\u00ean `[T\u00ean L\u1edbp]_IT103_Session05_Ex04`)*\n\n## 1. B\u1ea3ng so s\u00e1nh n\u1ed9p LMS\n\n| Ti\u00eau ch\u00ed | C\u1ea5u tr\u00fac A (`Card/Slot A`) | C\u1ea5u tr\u00fac B (`Card/Slot B`) |\n| :--- | :---: | :---: |\n| **S\u1ed1 t\u1ea7ng Auto Layout (t\u1eeb th\u1ebb xu\u1ed1ng t\u1edbi ch\u1eef `\"Thi\u1ebfu 1 kit\"`)** | **`2 t\u1ea7ng`** *(Card/Slot A \u2192 Badge/Status A)* | **`3 t\u1ea7ng`** *(Card/Slot B \u2192 Row/Top B \u2192 Badge/Status B)* |\n| **\u1ede `343px`, m\u1ea5t m\u1ea5y ph\u1ea7n t\u1eed?** | **M\u1ea5t `2` ph\u1ea7n t\u1eed** *(nh\u00e3n `Thi\u1ebfu 1 kit` v\u00e0 n\u00fat `Xu\u1ea5t kho`)* | **M\u1ea5t `0` ph\u1ea7n t\u1eed** *(hi\u1ec7n \u0111\u1ee7 to\u00e0n b\u1ed9)* |\n| **T\u00ean d\u00e0i: \u0111\u1ecdc \u0111\u1ee7 hay b\u1ecb c\u1eaft?** | **B\u1ecb c\u1eaft** | **\u0110\u1ecdc \u0111\u1ee7** *(t\u1ef1 xu\u1ed1ng 2 d\u00f2ng)* |\n| **H c\u1ee7a th\u1ebb \u1edf `343px` v\u1edbi t\u00ean d\u00e0i** | *(kh\u00f4ng c\u1ea7n)* | `~204px` *(\u0111\u1ecdc ch\u00ednh x\u00e1c \u00f4 `H` tr\u00ean b\u1ea3n sao Figma sau B\u01b0\u1edbc 2)* |\n\n## 2. Tr\u1ea3 l\u1eddi 2 c\u00e2u b\u1eaft bu\u1ed9c\nCho m\u00e0n h\u00ecnh \u0111i\u1ec7n tho\u1ea1i c\u1ee7a \u0111i\u1ec1u d\u01b0\u1ee1ng kho, t\u00f4i ch\u1ecdn **C\u1ea5u tr\u00fac B** *(x\u1ebfp d\u1ecdc k\u1ebft h\u1ee3p c\u00e1c kh\u1ed1i con `Fill container`)* v\u00ec m\u1ecdi th\u00f4ng tin c\u1ea3nh b\u00e1o t\u1ed3n kho v\u00e0 n\u00fat h\u00e0nh \u0111\u1ed9ng lu\u00f4n hi\u1ec3n th\u1ecb tr\u1ecdn v\u1eb9n \u1edf b\u1ec1 r\u1ed9ng h\u1eb9p `343px`. B\u1eb1ng ch\u1ee9ng trong b\u1ea3ng l\u00e0 \u1edf `343px`, C\u1ea5u tr\u00fac B **m\u1ea5t `0` ph\u1ea7n t\u1eed** v\u00e0 **\u0111\u1ecdc \u0111\u1ee7** t\u00ean v\u1eadt t\u01b0 d\u00e0i, trong khi C\u1ea5u tr\u00fac A l\u00e0m **m\u1ea5t t\u1edbi `2` ph\u1ea7n t\u1eed** quan tr\u1ecdng (nh\u00e3n `\"Thi\u1ebfu 1 kit\"` v\u00e0 n\u00fat `\"Xu\u1ea5t kho\"`) \u0111\u1ed3ng th\u1eddi c\u1eaft m\u1ea5t ph\u1ea7n cu\u1ed1i t\u00ean v\u1eadt t\u01b0.\n\n## 3. \u0110i\u1ec3m c\u1ed9ng (+10)\n- Khung `08:00` b\u1ecb kh\u00f3a kh\u00f4ng tr\u1eeb kho n\u00ean kho v\u1eabn c\u00f2n **`4` kit**.\n- Khung `09:00 \u2013 10:00` c\u00f3 3 b\u1ec7nh nh\u00e2n (c\u1ea7n `3` kit): v\u00ec `4 \u2265 3` n\u00ean **C\u00d3 xu\u1ea5t \u0111\u01b0\u1ee3c**, v\u00e0 xu\u1ea5t xong kho c\u00f2n l\u1ea1i `4 - 3 =` **`1 kit`**.\n", "Ex05": "# [T\u00ean L\u1edbp]_IT103_Session05_Ex05 \u2014 L\u00e0m b\u1ea3n Mobile cho m\u00e0n h\u00ecnh thanh to\u00e1n vi\u1ec7n ph\u00ed t\u1eeb b\u1ea3n Desktop\n\n- **M\u00e3 b\u00e0i:** `6af12b4fa9ae4dd12ebf389c` | **\u0110\u1ed9 kh\u00f3:** `EXCELLENT`\n- **File m\u1eabu Figma:** [M\u1edf node BT05](https://www.figma.com/design/D36DvIyVPIwcc3nurKXLij/IT103-BTVN---File-mau-S04-S08?node-id=28-5299) *(Duplicate \u2192 \u0111\u1eb7t t\u00ean `[T\u00ean L\u1edbp]_IT103_Session05_Ex05`)*\n\n## Tr\u1ea3 l\u1eddi 2 c\u00e2u n\u1ed9p LMS (`[VERIFIED]`)\n1. **C\u00e2u 1 (B\u01b0\u1edbc 2 \u0111\u1ed5i thu\u1ed9c t\u00ednh g\u00ec & v\u00ec sao kh\u00f4ng c\u1ea7n v\u1ebd l\u1ea1i b\u1ea3ng):**\n   - \u1ede B\u01b0\u1edbc 2, \u0111\u1ed5i h\u01b0\u1edbng d\u00f2ng ch\u1ea3y (**Flow / Direction**) c\u1ee7a `Row/Content` t\u1eeb **Horizontal (ngang)** sang **Vertical (d\u1ecdc)**.\n   - Kh\u00f4ng c\u1ea7n v\u1ebd l\u1ea1i `Table/Cost` v\u00ec b\u1ea3ng v\u00e0 c\u00e1c h\u00e0ng chi ph\u00ed b\u00ean trong \u0111\u00e3 d\u1ef1ng s\u1eb5n b\u1eb1ng Auto Layout v\u1edbi `Fill container`, n\u00ean khi \u0111\u1eb7t `Table/Cost` & `Panel/Summary` l\u00e0 `Fill container` v\u00e0 gi\u1ea3m Padding c\u1ee7a `Frame/Mobile` v\u1ec1 `16px`, c\u1ea3 hai kh\u1ed1i t\u1ef1 co v\u1ec1 \u0111\u00fang **`343px`** (`375 - 2 \u00d7 16`) m\u00e0 kh\u00f4ng v\u1ee1 ch\u1eef.\n2. **C\u00e2u 2 (T\u1ed5ng vi\u1ec7n ph\u00ed n\u1ebfu b\u1ec7nh nh\u00e2n KH\u00d4NG c\u00f3 BHYT):**\n   `200.000\u0111 (Kh\u00e1m) + 150.000\u0111 (X\u00e9t nghi\u1ec7m) + 85.000\u0111 (Thu\u1ed1c ngo\u00e0i danh m\u1ee5c) =` **`435.000\u0111`**.\n\n## \u0110i\u1ec3m c\u1ed9ng (+10)\n- X\u00f3a `Row/Cost 3` (d\u00f2ng BHYT `-280.000\u0111`) b\u1eb1ng ph\u00edm `Delete`, s\u1eeda `Text/Total` v\u00e0 `Text/PayLabel` th\u00e0nh **`435.000\u0111`** \u2192 `Table/Cost` t\u1ef1 ng\u1eafn l\u1ea1i 1 d\u00f2ng, `Panel/Summary` t\u1ef1 d\u1ecbch l\u00ean.\n"};
+    const inp = document.getElementById('clsName'); inp.value = localStorage.getItem('it103_class_name') || '';
+    function refresh() { const t = inp.value.trim() || '[Tên Lớp]'; document.querySelectorAll('.board-code').forEach(el => el.textContent = el.dataset.template.replace('[Tên Lớp]', t)); }
+    refresh(); inp.addEventListener('input', () => { localStorage.setItem('it103_class_name', inp.value.trim()); refresh(); });
+    function toast(m) { const el = document.getElementById('toast'); el.textContent = m; el.style.display = 'block'; setTimeout(() => el.style.display = 'none', 2500); }
+    async function copyMd(id) { await navigator.clipboard.writeText(MDS[id].replaceAll('[Tên Lớp]', inp.value.trim() || '[Tên Lớp]')); toast('Đã copy đáp án LMS ' + id + '!'); }
+  </script>
+</body>
+</html>
