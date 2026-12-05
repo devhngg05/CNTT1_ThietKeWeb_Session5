@@ -1,0 +1,9 @@
+{
+  "name": "IT103 Session05 Ex01 - Card/DoctorBooking Builder",
+  "id": "it103-session05-ex01-doctor-booking",
+  "api": "1.0.0",
+  "main": "code.js",
+  "capabilities": [],
+  "enableProposedApi": false,
+  "editorType": ["figma"]
+}

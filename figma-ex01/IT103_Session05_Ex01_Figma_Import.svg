@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="390" viewBox="0 0 960 390" fill="none">
+  <g id="BT01 - IT103_Session05_Ex01">
+    <rect width="960" height="390" fill="#F8FAFC"/>
+
+    <!-- Main Deliverable: W = 360px, H = 291px (Step 5 Long Doctor Name) -->
+    <g id="Card/DoctorBooking" transform="translate(40, 48)">
+      <rect width="360" height="291" rx="12" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+
+      <g id="Row/DoctorProfile" transform="translate(16, 16)">
+        <circle id="Avatar/Doctor" cx="24" cy="24" r="24" fill="#BFDBFE"/>
+        <g id="Column/DoctorMeta" transform="translate(64, 0)">
+          <text id="Text/DoctorName" x="0" y="15" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#111827">Thạc sĩ, Bác sĩ chuyên khoa II</text>
+          <text x="0" y="36" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#111827">Nguyễn Hoàng Minh Quân</text>
+          <text id="Text/Specialty" x="0" y="60" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B7280">Chuyên khoa Nội Tim mạch</text>
+        </g>
+      </g>
+
+      <g id="Box/AppointmentInfo" transform="translate(16, 98)">
+        <rect width="328" height="113" rx="8" fill="#F3F4F6"/>
+        <text id="Text/TimeSlot" x="14" y="28" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#111827">Khung giờ 08:00 - 09:00</text>
+        <text id="Text/SlotStatus" x="14" y="53" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="500" fill="#16A34A">Đã đăng ký 3/5, còn 2 chỗ</text>
+        <text id="Text/FeeInfo" x="14" y="78" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#4B5563">Phí khám 40.000đ (giá gốc 200.000đ, có</text>
+        <text x="14" y="96" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#4B5563">BHYT)</text>
+      </g>
+
+      <g id="Button/Book" transform="translate(16, 227)">
+        <rect width="328" height="48" rx="8" fill="#2563EB"/>
+        <text id="Text/BookLabel" x="164" y="29" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">Đặt lịch và lấy số thứ tự</text>
+      </g>
+    </g>
+
+    <!-- Bonus (+10): W = 480px -->
+    <g id="Card/DoctorBooking (Bonus 480px)" transform="translate(440, 48)">
+      <rect width="480" height="252" rx="12" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+
+      <g id="Row/DoctorProfile (480px)" transform="translate(16, 16)">
+        <circle id="Avatar/Doctor (480px)" cx="24" cy="24" r="24" fill="#BFDBFE"/>
+        <g id="Column/DoctorMeta (480px)" transform="translate(64, 0)">
+          <text id="Text/DoctorName (480px)" x="0" y="16" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#111827">Thạc sĩ, Bác sĩ chuyên khoa II Nguyễn Hoàng Minh Quân</text>
+          <text id="Text/Specialty (480px)" x="0" y="42" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B7280">Chuyên khoa Nội Tim mạch</text>
+        </g>
+      </g>
+
+      <g id="Box/AppointmentInfo (480px)" transform="translate(16, 80)">
+        <rect width="448" height="92" rx="8" fill="#F3F4F6"/>
+        <text x="14" y="28" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#111827">Khung giờ 08:00 - 09:00</text>
+        <text x="14" y="53" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="500" fill="#16A34A">Đã đăng ký 3/5, còn 2 chỗ</text>
+        <text x="14" y="78" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#4B5563">Phí khám 40.000đ (giá gốc 200.000đ, có BHYT)</text>
+      </g>
+
+      <g id="Button/Book (480px)" transform="translate(16, 188)">
+        <rect width="448" height="48" rx="8" fill="#2563EB"/>
+        <text x="224" y="29" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">Đặt lịch và lấy số thứ tự</text>
+      </g>
+    </g>
+  </g>
+</svg>
